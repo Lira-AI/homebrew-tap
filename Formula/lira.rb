@@ -5,13 +5,13 @@
 class Lira < Formula
   desc "AI terminal client for Lira task agents"
   homepage "https://lira-ai.com"
-  version "1.0.9"
+  version "1.0.10"
 
   depends_on :macos
   depends_on arch: :arm64
 
-  url "https://api.lira-ai.com/download/cli/1.0.9/lira-v1.0.9-aarch64-apple-darwin.tar.gz"
-  sha256 "f8e8c2667ae610ee3f43d57708b09def88f3e4c5b79fe8493dfb8ccf1060cf6c"
+  url "https://api.lira-ai.com/download/cli/1.0.10/lira-v1.0.10-aarch64-apple-darwin.tar.gz"
+  sha256 "b1602601deeca81d91398a42a716da2655c2e9c9db57d008f02d3d167e427e02"
 
   def install
     bin.install "lira"
