@@ -5,13 +5,13 @@
 class Lira < Formula
   desc "Terminal client for Lira cloud tasks"
   homepage "https://lira-ai.com"
-  version "2.16.0"
+  version "2.16.1"
 
   depends_on :macos
   depends_on arch: :arm64
 
-  url "https://api.lira-ai.com/download/cli/2.16.0/lira-v2.16.0-aarch64-apple-darwin.tar.gz"
-  sha256 "abcc20d2c22c673dd5e23ec8f41e6f0176c1ba945aa9eb5bd8938335a44307b3"
+  url "https://api.lira-ai.com/download/cli/2.16.1/lira-v2.16.1-aarch64-apple-darwin.tar.gz"
+  sha256 "ba6f7ff5d061d820d31b603e1506ca63881f63a1c1396cb35a4d69913cf3b8dc"
 
   def install
     libexec.install "lira", "lira-teleport", "lira-computer"
